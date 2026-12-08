@@ -1,0 +1,192 @@
+/* --- CSS RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- GLOBAL STYLES --- */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff; /* Set background to white */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* --- LEFT LOGO COLUMN --- */
+.logo-column {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff; /* Match background color */
+    padding: 2rem;
+}
+
+.logo-column img {
+    width: 400px; 
+}
+
+/* --- RIGHT FORM COLUMN --- */
+.form-column {
+    flex: 1;
+    padding: 2rem;
+    background-color: #ffffff;
+    margin-right: 8rem;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+/* --- FORM STYLES --- */
+.form-group {
+    margin-bottom: 1rem;
+    background: none; /* Remove background design */
+    box-shadow: none; /* Remove shadow */
+    border: none; /* Remove border */
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #555;
+}
+
+input[type="email"],
+input[type="text"],
+input[type="password"]#confirm_password {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="password"]#password {
+    width: 95%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="email"]:focus,
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #a8c2c2;
+    box-shadow: 0 0 0 3px rgba(168, 194, 194, 0.3);
+}
+
+/* --- PASSWORD FIELD WITH ICON --- */
+.password-wrapper {
+    position: relative;
+}
+
+/* --- INFO ICON --- */
+.info-icon {
+    position: absolute;
+    right: 5px; /* Adjusted spacing for when eye icon is removed */
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #007bff;
+    font-size: 1.2rem;
+    z-index: 5; /* Ensures it's clickable above input */
+}
+
+.info-box {
+    display: none;
+    position: absolute;
+    top: -35px; /* Slightly higher for visibility */
+    right: 30px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+
+/* --- PASSWORD VALIDATION --- */
+.error-message {
+    color: #d9534f; /* Red color for validation errors */
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+    display: block;
+    min-height: 1em; /* Prevents layout jump */
+}
+
+/* --- BUTTONS --- */
+.register-btn {
+    width: 100%;
+    padding: 0.85rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #a8c2c2;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+}
+
+.register-btn:hover {
+    background-color: #90abab;
+}
+
+/* --- FOOTER LINKS --- */
+.footer-links {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.footer-links p {
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.footer-links a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    color: #888;
+    font-size: 0.8rem;
+    margin-top: 1rem;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .logo-column {
+        margin-bottom: 1rem;
+    }
+
+    .form-column {
+        width: 100%;
+    }
+}
